@@ -13,9 +13,11 @@ So, if you have a list of numbers and you want to print each one, you use a for 
 
 _Solution:_
 
+
 ```python
 for i in range(0, 21):
     print(i)
+
 
 
 ** 2. Print the square of each number from 1 to 10**
