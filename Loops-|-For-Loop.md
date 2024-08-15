@@ -18,9 +18,7 @@ for i in range(0, 21):
     print(i)
 
 
-
-
-Print the square of each number from 1 to 10.
+** 2. Print the square of each number from 1 to 10**
 Print all odd numbers between 1 and 50.
 Print a list of numbers from 1 to 10.
 Find the sum of numbers from 1 to 100.
