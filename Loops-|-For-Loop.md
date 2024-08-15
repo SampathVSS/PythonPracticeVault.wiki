@@ -16,16 +16,7 @@ _Solution:_
 
 ```python
 for i in range(0, 21):
-    print(i)
+    print(i) ```
 
 
-
-** 2. Print the square of each number from 1 to 10**
-Print all odd numbers between 1 and 50.
-Print a list of numbers from 1 to 10.
-Find the sum of numbers from 1 to 100.
-Print the multiplication table for 7.
-Count the number of characters in a given string.
-Print the characters of a string one by one.
-Reverse a given string without using slicing.
-Print the first 10 even numbers.
+The above solution is achieved by using the for loop
