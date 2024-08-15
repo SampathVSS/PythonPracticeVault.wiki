@@ -16,7 +16,7 @@ _Solution:_
 
 ```python
 for i in range(0, 21):
-    print(i) ```
+    print(i)```python
 
 
 The above solution is achieved by using the for loop
