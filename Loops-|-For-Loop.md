@@ -7,3 +7,24 @@ So, if you have a list of numbers and you want to print each one, you use a for 
 
 ***
 
+**Level : Easy**
+
+**1. Print numbers from 1 to 20.**
+
+_Solution:_
+
+`for i in range(0,21):
+    print(i)`
+
+
+
+
+Print the square of each number from 1 to 10.
+Print all odd numbers between 1 and 50.
+Print a list of numbers from 1 to 10.
+Find the sum of numbers from 1 to 100.
+Print the multiplication table for 7.
+Count the number of characters in a given string.
+Print the characters of a string one by one.
+Reverse a given string without using slicing.
+Print the first 10 even numbers.
